@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "digjoy") (type "KiCad") (uri "${KIPRJMOD}/digjoy.kicad_sym") (options "") (descr ""))
+)

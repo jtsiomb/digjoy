@@ -1,0 +1,11 @@
+*.swp
+*.pdf
+*.lck
+_autosave-*
+*.kicad_prl
+*-backups
+\#auto_saved_files\#
+*.gcode
+*.stl
+*-bak
+gerber/
